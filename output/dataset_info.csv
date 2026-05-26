@@ -1,0 +1,11 @@
+Column,Data Type,Non-Null Values
+satisfaction_level,float64,14999
+last_evaluation,float64,14999
+number_project,int64,14999
+average_montly_hours,int64,14999
+time_spend_company,int64,14999
+Work_accident,int64,14999
+left,int64,14999
+promotion_last_5years,int64,14999
+Department,str,14999
+salary,str,14999
